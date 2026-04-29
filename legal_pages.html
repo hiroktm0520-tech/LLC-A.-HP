@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>特定商取引法に基づく表記 / プライバシーポリシー | 合同会社A.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400;500&family=Shippori+Mincho:wght@400;500;600&family=Noto+Sans+JP:wght@200;300;400&family=Cinzel:wght@300;400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink:      #1a1410;
+  --washi:    #f5f0e8;
+  --washi-2:  #ede6d6;
+  --washi-3:  #e0d5c0;
+  --gold:     #9a7b3c;
+  --gold-lt:  #c4a35a;
+  --gray-ink: #6b5f52;
+  --border:   rgba(154,123,60,0.2);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--washi);
+  color: var(--ink);
+  font-family: 'Noto Sans JP', sans-serif;
+  font-weight: 300;
+  line-height: 1.9;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 900;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5vw;
+  background: rgba(245,240,232,0.97);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 16px rgba(26,20,16,0.05);
+}
+.nav-logo {
+  font-family: 'IM Fell English', serif;
+  font-size: 1.6rem;
+  font-style: italic;
+  color: var(--gold);
+  text-decoration: none;
+}
+.nav-back {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  color: var(--gray-ink);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.3s;
+}
+.nav-back:hover { color: var(--gold); }
+.nav-tabs {
+  display: flex;
+  gap: 0;
+  list-style: none;
+}
+.nav-tabs a {
+  display: block;
+  padding: 0 1.5rem;
+  height: 64px;
+  line-height: 64px;
+  font-size: 0.72rem;
+  font-weight: 300;
+  letter-spacing: 0.12em;
+  color: var(--gray-ink);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s;
+}
+.nav-tabs a:hover,
+.nav-tabs a.active { color: var(--gold); border-bottom-color: var(--gold); }
+
+/* PAGE HEADER */
+.page-header {
+  padding: 120px 5vw 60px;
+  background: var(--ink);
+  position: relative;
+  overflow: hidden;
+}
+.page-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 50% 0%, transparent 62%, rgba(154,123,60,0.07) 62%, rgba(154,123,60,0.07) 67%, transparent 67%),
+    radial-gradient(circle at 0% 50%, transparent 62%, rgba(154,123,60,0.05) 62%, rgba(154,123,60,0.05) 67%, transparent 67%);
+  background-size: 36px 36px;
+  background-position: 0 0, 18px 0;
+}
+.page-header-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+.page-header-en {
+  font-family: 'Cinzel', serif;
+  font-size: 0.58rem;
+  font-weight: 300;
+  letter-spacing: 0.5em;
+  color: var(--gold-lt);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 1rem;
+}
+.page-header-title {
+  font-family: 'Shippori Mincho', serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 600;
+  color: var(--washi);
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+}
+.page-header-rule {
+  width: 36px; height: 1.5px;
+  background: var(--gold);
+  margin-top: 1.2rem;
+}
+
+/* MAIN */
+.legal-wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 80px 5vw 120px;
+}
+
+/* SECTION */
+.legal-section {
+  margin-bottom: 80px;
+  scroll-margin-top: 80px;
+}
+.legal-section-title {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--gold);
+  margin-bottom: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.legal-section-title::before {
+  content: '';
+  display: inline-block;
+  width: 6px; height: 6px;
+  background: var(--gold);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* TABLE */
+.legal-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+}
+.legal-table tr {
+  border-bottom: 1px solid rgba(154,123,60,0.12);
+}
+.legal-table tr:last-child { border-bottom: none; }
+.legal-table th {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--gold);
+  letter-spacing: 0.12em;
+  padding: 1.1rem 2rem 1.1rem 0;
+  text-align: left;
+  vertical-align: top;
+  white-space: nowrap;
+  width: 30%;
+}
+.legal-table td {
+  font-size: 0.85rem;
+  color: var(--ink);
+  padding: 1.1rem 0;
+  line-height: 1.9;
+  vertical-align: top;
+}
+.legal-table td a { color: var(--gold); }
+
+/* PROSE */
+.legal-lead {
+  font-size: 0.88rem;
+  color: var(--gray-ink);
+  line-height: 2.1;
+  margin-bottom: 2.5rem;
+  padding: 1.5rem 2rem;
+  background: var(--washi-2);
+  border-left: 3px solid var(--gold);
+}
+.legal-prose {
+  font-size: 0.85rem;
+  color: var(--gray-ink);
+  line-height: 2.1;
+  margin-bottom: 1.5rem;
+}
+.legal-prose strong {
+  font-weight: 500;
+  color: var(--ink);
+  display: block;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-family: 'Shippori Mincho', serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+}
+.legal-prose ul {
+  padding-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+.legal-prose li {
+  margin-bottom: 0.4rem;
+  list-style: none;
+  position: relative;
+  padding-left: 1rem;
+}
+.legal-prose li::before {
+  content: '一';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-size: 0.7rem;
+}
+
+/* ARTICLE */
+.legal-article {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(154,123,60,0.1);
+}
+.legal-article:last-child { border-bottom: none; }
+.legal-article-title {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+}
+.art-num {
+  font-family: 'Cinzel', serif;
+  font-size: 0.62rem;
+  font-weight: 400;
+  color: var(--gold);
+  letter-spacing: 0.2em;
+  flex-shrink: 0;
+}
+
+/* FOOTER */
+footer {
+  background: var(--ink);
+  padding: 2.5rem 5vw;
+  border-top: 1px solid rgba(154,123,60,0.2);
+}
+.footer-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.footer-logo {
+  font-family: 'IM Fell English', serif;
+  font-size: 1.4rem;
+  font-style: italic;
+  color: var(--gold);
+}
+.footer-info {
+  font-size: 0.72rem;
+  color: rgba(245,240,232,0.4);
+  line-height: 1.8;
+  letter-spacing: 0.06em;
+}
+.footer-copy {
+  font-size: 0.65rem;
+  color: rgba(245,240,232,0.25);
+  letter-spacing: 0.1em;
+}
+
+/* NOTICE BOX */
+.notice-box {
+  background: var(--washi-2);
+  border: 1px solid var(--border);
+  padding: 1.5rem 2rem;
+  margin-top: 2rem;
+  font-size: 0.78rem;
+  color: var(--gray-ink);
+  line-height: 2;
+}
+.notice-box strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+@media (max-width: 700px) {
+  .legal-table th { width: 35%; font-size: 0.72rem; }
+  .nav-tabs { display: none; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="adot_website_v3.html" class="nav-logo">A.</a>
+  <ul class="nav-tabs">
+    <li><a href="#tokusho" class="active">特定商取引法に基づく表記</a></li>
+    <li><a href="#privacy">プライバシーポリシー</a></li>
+  </ul>
+  <a href="adot_website_v3.html" class="nav-back">← サイトトップへ戻る</a>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-inner">
+    <span class="page-header-en">Legal Information</span>
+    <h1 class="page-header-title">
+      特定商取引法に基づく表記<br>
+      <span style="font-size:0.75em;font-weight:400;color:rgba(245,240,232,0.6);letter-spacing:0.08em;">プライバシーポリシー</span>
+    </h1>
+    <div class="page-header-rule"></div>
+  </div>
+</div>
+
+<div class="legal-wrap">
+
+  <!-- ========== 特定商取引法 ========== -->
+  <section class="legal-section" id="tokusho">
+    <h2 class="legal-section-title">特定商取引法に基づく表記</h2>
+
+    <div class="legal-lead">
+      合同会社A.は、特定商取引に関する法律（特定商取引法）に基づき、以下の通り表記します。
+    </div>
+
+    <table class="legal-table">
+      <tr>
+        <th>事業者名</th>
+        <td>合同会社A.（エードット）</td>
+      </tr>
+      <tr>
+        <th>代表者</th>
+        <td>田中 湧大</td>
+      </tr>
+      <tr>
+        <th>所在地</th>
+        <td>〒150-0011　東京都渋谷区本町5-14-12-409</td>
+      </tr>
+      <tr>
+        <th>電話番号</th>
+        <td>03-6821-8207<br>
+          <span style="font-size:0.78rem;color:var(--gray-ink);">受付時間：平日 10:00〜18:00（土日祝日・年末年始を除く）</span>
+        </td>
+      </tr>
+      <tr>
+        <th>メールアドレス</th>
+        <td>info@adot-7.com</td>
+      </tr>
+      <tr>
+        <th>Webサイト</th>
+        <td><a href="https://adot-7.com/" target="_blank">https://adot-7.com/</a></td>
+      </tr>
+      <tr>
+        <th>法人番号</th>
+        <td>3011503006579</td>
+      </tr>
+      <tr>
+        <th>サービスの名称</th>
+        <td>
+          ① 経営コンサルティングサービス（事業開発・財務支援）<br>
+          ② 不動産開発支援サービス<br>
+          ③ 個人向け資産形成コンサルティングサービス
+        </td>
+      </tr>
+      <tr>
+        <th>サービスの内容</th>
+        <td>
+          ① 法人向け事業計画策定・財務改善・資金調達支援・プロジェクト推進支援<br>
+          ② 不動産開発案件の事業計画・収支計画・資金調達・折衝・実行支援<br>
+          ③ 個人向け資産形成戦略立案・助成金活用支援・財務・相続コンサルティング
+        </td>
+      </tr>
+      <tr>
+        <th>サービス料金</th>
+        <td>
+          個別のご相談内容・業務範囲・期間により異なります。<br>
+          初回ご相談は無料です。業務委託契約締結時に別途お見積もりを提示します。<br>
+          <span style="font-size:0.78rem;color:var(--gray-ink);">※ 消費税は別途申し受けます。</span>
+        </td>
+      </tr>
+      <tr>
+        <th>支払時期・方法</th>
+        <td>
+          契約締結後、請求書発行日より30日以内に銀行振込にてお支払いください。<br>
+          振込手数料はお客様のご負担とします。
+        </td>
+      </tr>
+      <tr>
+        <th>サービス提供時期</th>
+        <td>契約締結後、双方合意のスケジュールに基づき提供します。</td>
+      </tr>
+      <tr>
+        <th>キャンセル・解約について</th>
+        <td>
+          業務開始前のキャンセルは、書面によるご連絡をもって受け付けます。<br>
+          業務開始後の解約については、契約書に定める条件に従います。<br>
+          既に提供済みの役務に係る対価はご返金できません。
+        </td>
+      </tr>
+      <tr>
+        <th>返金について</th>
+        <td>
+          役務の性質上、提供済みのコンサルティングサービスに係る料金の返金は原則として行いません。<br>
+          ただし、当社の責めに帰すべき事由による場合はこの限りではありません。
+        </td>
+      </tr>
+      <tr>
+        <th>クーリングオフについて</th>
+        <td>
+          本サービスは法人間取引（BtoB）を主とするコンサルティング業務です。消費者契約法上の個人向けサービスについては、役務提供開始前であれば書面によるご通知から8日間のクーリングオフが適用される場合があります。詳細はお問い合わせください。
+        </td>
+      </tr>
+      <tr>
+        <th>動作環境</th>
+        <td>本サービスはオフライン・オンライン双方にて提供します。</td>
+      </tr>
+    </table>
+
+    <div class="notice-box">
+      <strong>注意事項</strong><br>
+      ・個人向け資産形成コンサルティングにおける過去の運用実績・数値は、将来の成果を保証するものではありません。<br>
+      ・助成金・補助金の活用可否は、制度要件および申請時点の条件によって異なります。<br>
+      ・投資判断はお客様ご自身の責任において行っていただきますようお願いします。
+    </div>
+  </section>
+
+  <!-- ========== プライバシーポリシー ========== -->
+  <section class="legal-section" id="privacy">
+    <h2 class="legal-section-title">プライバシーポリシー</h2>
+
+    <div class="legal-lead">
+      合同会社A.（以下「当社」）は、お客様の個人情報の保護を重要な責務と認識し、以下のプライバシーポリシーを定めます。当社のサービスをご利用いただく場合は、本ポリシーにご同意いただいたものとみなします。
+    </div>
+
+    <div class="legal-article">
+      <h3 class="legal-article-title"><span class="art-num">第1条</span>個人情報の定義</h3>
+      <p class="legal-prose">
+        本ポリシーにおける「個人情報」とは、個人情報の保護に関する法律（個人情報保護法）に定める個人情報、すなわち生存する個人に関する情報であって、氏名・住所・電話番号・メールアドレス・その他の記述等により特定の個人を識別できるものをいいます。
+      </p>
+    </div>
+
+    <div class="legal-article">
+      <h3 class="legal-article-title"><span class="art-num">第2条</span>個人情報の収集方法</h3>
+      <p class="legal-prose">
+        当社は、以下の方法により個人情報を収集することがあります。
+        <strong></strong>
+        <ul>
+          <li>お問い合わせフォームまたはメールによるご連絡時</li>
+          <li>お電話によるご相談・お問い合わせ時</li>
+          <li>業務委託契約締結時</li>
+          <li>名刺交換・面談等の対面でのやり取り時</li>
+          <li>当社ウェブサイトへのアクセス時（Cookieによる情報取得を含む）</li>
+        </ul>
+      </p>
+    </div>
+
+    <div class="legal-article">
+      <h3 class="legal-article-title"><span class="art-num">第3条</span>個人情報の利用目的</h3>
+      <p class="legal-prose">
+        当社は、収集した個人情報を以下の目的のために利用します。
+        <strong></strong>
+        <ul>
+          <li>コンサルティングサービスの提供および業務遂行のため</li>
+          <li>お問い合わせへの回答・連絡のため</li>
+          <li>契約の締結・管理・履行のため</li>
+          <li>請求書・見積書等の発行・送付のため</li>
+          <li>当社サービスに関する情報提供・ご案内のため</li>
+          <li>サービス改善・新サービス開発のための分析・調査のため</li>
+          <li>法令上の義務を履行するため</li>
+        </ul>
+      </p>
+    </div>
+
+    <div class="legal-article">
+      <h3 class="legal-article-title"><span class="art-num">第4条</span>個人情報の第三者提供</h3>
+      <p class="legal-prose">
+        当社は、以下の場合を除き、お客様の個人情報を第三者に提供・開示しません。
+        <strong></strong>
+        <ul>
+          <li>お客様の事前の同意がある場合</li>
+          <li>法令に基づき開示が必要な場合</li>
+          <li>人の生命・身体・財産の保護のために必要であり、お客様の同意を得ることが困難な場合</li>
+          <li>国の機関・地方公共団体等が法令の定める事務を遂行するために必要な場合</li>
+          <li>業務委託先（守秘義務契約締結済み）への提供が業務遂行上必要な場合</li>
+        </ul>
+      </p>
+    </div>
+
+    <div class="legal-article">
+      <h3 class="legal-article-title"><span class="art-num">第5条</span>個人情報の管理・安全対策</h3>
+      <p class="legal-prose">
+        当社は、収集した個人情報の漏洩・滅失・毀損を防ぐため、適切なセキュリティ対策を講じます。アクセス権限の管理、データの暗号化、外部からの不正アクセス防止措置を実施し、個人情報を安全に管理します。
+      </p>
+    </div>
+
+    <div class="legal-article">
+      <h3 class="legal-article-title"><span class="art-num">第6条</span>Cookieの利用について</h3>
+      <p class="legal-prose">
+        当社ウェブサイトでは、サービス向上・アクセス解析のためにCookieを使用することがあります。Cookieにより個人を直接特定することはありません。お客様はブラウザの設定によりCookieの使用を拒否できますが、その場合一部のサービスが正常に機能しない場合があります。
+      </p>
+    </div>
+
+    <div class="legal-article">
+      <h3 class="legal-article-title"><span class="art-num">第7条</span>個人情報の開示・訂正・削除</h3>
+      <p class="legal-prose">
+        お客様は、当社が保有するご自身の個人情報について、開示・訂正・追加・削除・利用停止・消去を請求する権利を有します。ご請求の際は、下記お問い合わせ窓口までご連絡ください。ご本人確認の上、合理的な期間内に対応いたします。
+      </p>
+    </div>
+
+    <div class="legal-article">
+      <h3 class="legal-article-title"><span class="art-num">第8条</span>未成年者の個人情報</h3>
+      <p class="legal-prose">
+        当社のサービスは原則として成人を対象としています。未成年者が個人情報を提供する場合は、保護者の同意を得た上でご連絡いただきますようお願いします。
+      </p>
+    </div>
+
+    <div class="legal-article">
+      <h3 class="legal-article-title"><span class="art-num">第9条</span>プライバシーポリシーの変更</h3>
+      <p class="legal-prose">
+        当社は、法令変更・事業内容の変化・その他必要に応じて、本ポリシーを改定する場合があります。重要な変更がある場合は、当社ウェブサイト上で告知します。改定後のポリシーは、ウェブサイト掲載時より効力を生じます。
+      </p>
+    </div>
+
+    <div class="legal-article">
+      <h3 class="legal-article-title"><span class="art-num">第10条</span>お問い合わせ窓口</h3>
+      <p class="legal-prose">
+        個人情報の取り扱いに関するご質問・ご相談・開示等のご請求は、下記までお問い合わせください。
+      </p>
+      <table class="legal-table" style="margin-top:1rem;">
+        <tr><th>事業者名</th><td>合同会社A.（エードット）</td></tr>
+        <tr><th>担当窓口</th><td>個人情報保護担当</td></tr>
+        <tr><th>所在地</th><td>〒150-0011　東京都渋谷区本町5-14-12-409</td></tr>
+        <tr><th>電話</th><td>03-6821-8207（平日 10:00〜18:00）</td></tr>
+        <tr><th>メール</th><td>info@adot-7.com</td></tr>
+      </table>
+    </div>
+
+    <div class="notice-box">
+      <strong>制定日・改定日</strong><br>
+      制定日：2025年6月6日<br>
+      最終改定日：2025年6月6日<br><br>
+      合同会社A.　代表社員　田中 湧大
+    </div>
+  </section>
+
+</div><!-- /legal-wrap -->
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">A.</span>
+    <div class="footer-info">
+      合同会社A.（エードット）　〒150-0011 東京都渋谷区本町5-14-12-409<br>
+      法人番号：3011503006579　資本金：500万円　設立：2025年6月6日
+    </div>
+    <span class="footer-copy">© 2025 A. LLC All Rights Reserved.</span>
+  </div>
+</footer>
+
+<script>
+// Tab highlight on scroll
+const sections = document.querySelectorAll('.legal-section');
+const tabs = document.querySelectorAll('.nav-tabs a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 120) current = s.id;
+  });
+  tabs.forEach(t => {
+    t.classList.toggle('active', t.getAttribute('href') === '#' + current);
+  });
+});
+</script>
+
+</body>
+</html>
